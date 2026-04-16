@@ -1,0 +1,3 @@
+package.json is a file where all the meta data for project are kept
+
+.env keeps all the files safe because it is not public
